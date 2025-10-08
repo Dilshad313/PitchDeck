@@ -1,0 +1,255 @@
+%----------------------------------------------------------------------------------------
+%PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+\documentclass[aspectratio=169,xcolor=dvipsnames, t]{beamer}
+\usepackage{fontspec} % Allows using custom font. MUST be before loading the theme!
+\usetheme{SimplePlusAIC}
+\usepackage{hyperref}
+\usepackage{graphicx} % Allows including images
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and  \bottomrule in tables
+\usepackage{tikz} % For diagrams
+\usepackage{ragged2e} % Required for \justifying command
+
+% ADD YOUR PACKAGES BELOW
+\usepackage{amsmath}
+\usepackage{comment}
+
+%----------------------------------------------------------------------------------------
+%TITLE PAGE CONFIGURATION
+%----------------------------------------------------------------------------------------
+
+\title[Spiritus]{Project Spiritus} % The short title appears at the bottom of every slide
+\subtitle{A Comprehensive Digital Health & Wellness Ecosystem} % A subtitle for your project
+
+\author[]{Spiritus Development Team}
+\institute[Your Organization]{Spiritus Wellness Platform}
+% Your institution as it will appear on the bottom of every slide
+
+\date{\today} % Date, can be changed to a custom date
+
+%----------------------------------------------------------------------------------------
+%PRESENTATION SLIDES
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\maketitlepage
+
+\begin{frame}[t]{Overview}
+    % This slide will automatically list the sections of your presentation
+    \tableofcontents
+\end{frame}
+
+%------------------------------------------------
+\makesection{Introduction}
+%------------------------------------------------
+
+\begin{frame}{The Problem}
+\vspace{0.7cm}
+    \begin{itemize}
+        \justifying\LARGE Modern individuals struggle with finding authentic paths to mental wellness, personal growth, and spiritual development. Traditional wellness apps offer generic solutions without the depth needed for true transformation. There's a gap for platforms that combine structured learning with profound philosophical guidance, integrated healthcare, and community support.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Our Vision}
+\vspace{0.7cm}
+    \begin{itemize}
+         \LARGE To create a transformative digital wellness ecosystem that combines structured personal development courses with AI-powered philosophical guidance, integrated healthcare services, community support, and practical wellness tools, empowering individuals to achieve mental clarity, emotional resilience, and spiritual growth.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{The Solution: Spiritus}
+\vspace{0.7cm}
+    \begin{itemize}
+        \justifying\LARGE Spiritus is a comprehensive wellness ecosystem that integrates structured educational courses with profound philosophical guidance, healthcare services, community forums, and practical wellness tools. It features meditation practices, personal development modules, an AI companion (Neha), healthcare appointments, cab booking for wellness journeys, and peer community support, creating a unique path to holistic well-being.
+    \end{itemize}
+\end{frame}
+
+%------------------------------------------------
+\makesection{Core Features}
+%------------------------------------------------
+
+\begin{frame}{What Spiritus Offers}
+    \begin{columns}[T] % Splits the slide into columns
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Educational Platform}
+                \begin{itemize}
+                    \item Comprehensive wellness courses
+                    \item Personalized learning paths
+                    \item Progress tracking \& milestones
+                    \item Modules on mindfulness, self-discipline, meditation
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{block}{AI-Powered Guidance}
+                 \begin{itemize}
+                    \item Neha - AI wellness companion
+                    \item Philosophical insights from Kapil Gupta
+                    \item Real-time conversational guidance
+                    \item Deep spiritual wisdom integration
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+
+    \begin{alertblock}{Comprehensive Wellness Ecosystem}
+        \begin{itemize}
+        \item Healthcare appointments and video calls
+        \item Cab booking for wellness journeys
+        \item Community forums for peer support
+        \item Doctor and hospital directories
+        \item Prescription and appointment management
+    \end{itemize}
+    \end{alertblock}
+\end{frame}
+
+\begin{frame}{Platform Features Overview}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Wellness \& Personal Development}
+                \begin{itemize}
+                    \item Meditation modules
+                    \item Yoga practices
+                    \item Stress management courses
+                    \item Communication skills training
+                    \item Goal setting guidance
+                    \item Self-confidence building
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Healthcare Integration}
+                 \begin{itemize}
+                    \item Doctor appointment booking
+                    \item Hospital directory
+                    \item Video consultation capabilities
+                    \item Prescription management
+                    \item Teletherapy options
+                    \item Mental health resources
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+    
+    \begin{block}{Social \& Community Features}
+        \begin{itemize}
+            \item Community forums for discussions
+            \item Peer support groups
+            \item Testimonials and success stories
+            \item Upvote and bookmark features
+            \item Feedback and rating systems
+        \end{itemize}
+    \end{block}
+\end{frame}
+
+\begin{frame}{Technology Stack}
+    \begin{itemize}
+        \item \textbf{Frontend:} React.js with Vite, Tailwind CSS for responsive UI
+        \item \textbf{Backend:} Node.js/Express with MongoDB for data persistence
+        \item \textbf{Database:} MongoDB with Mongoose ODM for scalability
+        \item \textbf{AI/ML:} Google's Gemini AI for conversational experiences
+        \item \textbf{Authentication:} JWT with bcrypt for secure user management
+        \item \textbf{File Storage:} Cloudinary for image and document storage
+        \item \textbf{Payment Integration:} Razorpay for secure transactions
+        \item \textbf{Deployment:} Vercel for frontend and cloud platforms for backend
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{System Architecture}
+    \begin{figure}
+        \centering
+        \begin{tikzpicture}
+            \node[draw, rectangle, minimum width=0.8\textwidth, minimum height=0.6\textheight, align=center, text width=0.7\textwidth] at (current page.center)
+            {
+                \Huge \textbf{Spiritus Architecture Diagram}
+                \vspace{1cm}
+                
+                \Large Client (React) \rightarrow API Server (Node.js) \rightarrow Database (MongoDB) \rightarrow AI Services (Google Gemini) \rightarrow Cloudinary \rightarrow Payment Gateway
+            };
+        \end{tikzpicture}
+        \caption{High-level overview of the Spiritus platform architecture.}
+    \end{figure}
+\end{frame}
+
+
+%------------------------------------------------
+\makesection{Project Roadmap}
+%------------------------------------------------
+
+\begin{frame}{Current Status \& Progress}
+    \begin{itemize}
+        \item \textbf{Phase 1: Core Platform Development (Complete)}
+        \begin{itemize}
+            \item User authentication and registration system implemented
+            \item Course management and progress tracking implemented
+            \item AI integration with Neha conversation system complete
+            \item Healthcare appointment booking system built
+            \item Cab booking and driver management system integrated
+        \end{itemize}
+        \item \textbf{Phase 2: Feature Enhancement (In Progress)}
+        \begin{itemize}
+            \item Advanced course content creation and management
+            \item Admin panel for course and user management
+            \item Community forum development
+            \item Doctor and hospital directories
+        \end{itemize}
+        \item \textbf{Next Step: Beta Testing}
+        \begin{itemize}
+            \item User testing to gather feedback on integrated features
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Future Roadmap}
+    \begin{table}
+        \centering
+        \begin{tabular}{l l}
+            \toprule
+            \textbf{Quarter} & \textbf{Key Objectives} \\
+            \midrule
+            Q4 2025 & Beta Testing \& User Feedback Integration \\
+            Q1 2026 & Enhanced AI Wellness Features \& Content Library \\
+            Q2 2026 & Community Features \& Advanced Personalization \\
+            Q3 2026 & Mobile App Launch \& Advanced Healthcare Integration \\
+            \bottomrule
+        \end{tabular}
+        \caption{A forward-looking plan for Project Spiritus.}
+    \end{table}
+\end{frame}
+
+
+%------------------------------------------------
+\makesection{Conclusion}
+%------------------------------------------------
+
+\begin{frame}{Summary}
+    \begin{itemize}
+        \item \LARGE Spiritus addresses the critical need for authentic, comprehensive mental wellness tools.
+        \vspace{0.5cm}
+        \item \LARGE Our solution uniquely combines structured learning with deep philosophical guidance, healthcare services, and community support.
+        \vspace{0.5cm}
+        \item \LARGE We have a robust technical foundation with proven AI integration, healthcare services, and a complete wellness ecosystem.
+    \end{itemize}
+\end{frame}
+
+%------------------------------------------------
+\makesection{Q\&A}
+%------------------------------------------------
+
+\begin{frame}
+    \frametitle{Questions \& Answers}
+    \vfill
+    \centering
+    \Huge Thank you for your attention.
+    \vfill
+\end{frame}
+
+%----------------------------------------------------------------------------------------
+% Final PAGE
+\finalpagetext{Thank You.}
+%----------------------------------------------------------------------------------------
+\makefinalpage
+%----------------------------------------------------------------------------------------
+\end{document}

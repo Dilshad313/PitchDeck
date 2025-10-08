@@ -1,0 +1,94 @@
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+\documentclass[aspectratio=169,xcolor=dvipsnames, t]{beamer}
+\usepackage{fontspec} % Allows using custom font. MUST be before loading the theme!
+\usetheme{SimplePlusAIC}
+\usepackage{hyperref}
+\usepackage{graphicx} % Allows including images
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and \bottomrule in tables
+\usepackage{tikz}
+\usetikzlibrary{positioning, shapes.geometric, arrows.meta}
+\usepackage{ragged2e} % Required for \justifying command
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{pifont} % For checkmark symbols
+
+% Custom colors
+\definecolor{customgreen}{rgb}{0,0.5,0}
+\definecolor{customblue}{rgb}{0.2,0.4,0.8}
+
+% Set block colors
+\setbeamercolor{block title}{bg=customblue, fg=white}
+\setbeamercolor{block body}{bg=customblue!10, fg=black}
+\setbeamercolor{block title example}{bg=customgreen, fg=white}
+\setbeamercolor{block body example}{bg=customgreen!10, fg=black}
+
+% Checkmark command
+\newcommand{\checkmark}{\ding{51}}
+
+%----------------------------------------------------------------------------------------
+%	TITLE PAGE CONFIGURATION
+%----------------------------------------------------------------------------------------
+
+\title[Spiritus]{Spiritus}
+\subtitle{A Comprehensive Digital Wellness Ecosystem}
+
+\author[Sudheesh P]{Sudheesh P}
+\institute[Spiritus]{Founder \& Lead Developer}
+
+\date{\today}
+
+%----------------------------------------------------------------------------------------
+%	PRESENTATION SLIDES
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\maketitlepage
+
+\begin{frame}[t]{Overview}
+    \tableofcontents
+\end{frame}
+
+%------------------------------------------------
+% INCLUDE SECTION FILES
+%------------------------------------------------
+
+\input{01-introduction.tex}
+\input{02-solution.tex}
+\input{03-features-enhanced.tex}
+\input{04-technology.tex}
+\input{05-business-enhanced.tex}
+\input{06-roadmap.tex}
+\input{07-team.tex}
+\input{08-conclusion.tex}
+
+%------------------------------------------------
+% Q&A SECTION
+%------------------------------------------------
+\makesection{Q\&A}
+
+\begin{frame}
+    \frametitle{Questions \& Discussion}
+    \vfill
+    \begin{center}
+        \Huge Thank You!
+        \vspace{1cm}
+        
+        \Large
+        \textbf{Sudheesh P}\\
+        Founder \& Lead Developer\\
+        \vspace{0.5cm}
+        \textbf{Spiritus - Clean Your Mind and Spirit With Us}
+    \end{center}
+    \vfill
+\end{frame}
+
+%----------------------------------------------------------------------------------------
+% FINAL PAGE
+%----------------------------------------------------------------------------------------
+\finalpagetext{Let's Transform Wellness Together}
+\makefinalpage
+
+\end{document}

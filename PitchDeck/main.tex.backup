@@ -1,0 +1,360 @@
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND THEMES
+%----------------------------------------------------------------------------------------
+\documentclass[aspectratio=169,xcolor=dvipsnames, t]{beamer}
+\usepackage{fontspec} % Allows using custom font. MUST be before loading the theme!
+\usetheme{SimplePlusAIC}
+\usepackage{hyperref}
+\usepackage{graphicx} % Allows including images
+\usepackage{booktabs} % Allows the use of \toprule, \midrule and \bottomrule in tables
+\usepackage{tikz}
+\usetikzlibrary{positioning, shapes.geometric, arrows.meta}
+\usepackage{ragged2e} % Required for \justifying command
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{pifont} % For checkmark symbols
+
+% Custom colors
+\definecolor{customgreen}{rgb}{0,0.5,0}
+\definecolor{customblue}{rgb}{0.2,0.4,0.8}
+
+% Set block colors
+\setbeamercolor{block title}{bg=customblue, fg=white}
+\setbeamercolor{block body}{bg=customblue!10, fg=black}
+\setbeamercolor{block title example}{bg=customgreen, fg=white}
+\setbeamercolor{block body example}{bg=customgreen!10, fg=black}
+
+% Checkmark command
+\newcommand{\checkmark}{\ding{51}}
+
+%----------------------------------------------------------------------------------------
+%	TITLE PAGE CONFIGURATION
+%----------------------------------------------------------------------------------------
+
+\title[Spiritus]{Spiritus}
+\subtitle{A Comprehensive Digital Wellness Ecosystem}
+
+\author[Sudheesh P]{Sudheesh P}
+\institute[Spiritus]{Founder \& Lead Developer}
+
+\date{\today}
+
+%----------------------------------------------------------------------------------------
+%	PRESENTATION SLIDES
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\maketitlepage
+
+\begin{frame}[t]{Overview}
+    \tableofcontents
+\end{frame}
+
+%------------------------------------------------
+% Section divider frame
+\makesection{Introduction}
+
+%------------------------------------------------
+% Bullets
+\begin{frame}{What is Machine Learning?}
+\vspace{0.7cm}
+    \begin{itemize}
+        \LARGE Machine learning is a field of computer science that allows computers to learn without being explicitly programmed.
+    \end{itemize}
+    
+\end{frame}
+
+%\begin{frame}{Traditional Programming VS Machine learning}
+%\vspace{0.7cm}
+ %   \begin{itemize}
+  %      \justifying\LARGE In traditional programming, you write code that tells the computer exactly what to do step by step. In machine learning, you provide the computer with data and algorithms, and the computer learns to perform a task by itself.
+    
+  %  \end{itemize}
+%\end{frame}
+%{\fontfamily{cmr}\selectfont This text uses the Computer Modern font.}
+\makesection{Importance of Machine Learning}
+\begin{frame}{Why is machine learning important?}
+\vspace{0.7cm}
+    \begin{itemize}
+        \justifying\LARGE 
+        \item Data in many domains is huge.
+        \item Patterns in many domains are subtle, weak, buried in noise, or involve complex interactions of attributes. 
+        \item In some domains discovery and use of patterns must happen in real time, e.g. in streaming data.
+        
+    \end{itemize}
+\end{frame}
+\begin{frame}{Importance of Data in Machine Learning}
+\vspace{0.7cm}
+    \begin{itemize}
+        \LARGE Machine learning algorithms are data-driven. They learn from patterns in data to make predictions or decisions. The more data you have, the better the machine learning algorithm will perform.
+        
+    \end{itemize}
+    
+\end{frame}
+%------------------------------------------------
+% Lists
+\makesection{Types of Machine Learning}
+\begin{frame}{Types of Machine Learning}
+    \begin{enumerate}
+        \LARGE\item Supervised learning
+        \item Unsupervised learning
+        \item Reinforcement learning
+        \end{enumerate}
+\end{frame}
+
+% Table
+\begin{frame}{}
+\vfill
+    \begin{center}
+    \begin{table}
+        \begin{tabular}{l l}
+            \toprule
+            \textbf{Type of Learning} & \textbf{Definition} \\
+            \midrule 
+            Supervised learning         & Learns a mapping between inputs and desired outputs         \\
+            Unsupervised learning         & Learns patterns from unlabeled data       \\
+            Reinforcement learning         & Learns by interacting with an environment     \\
+            \bottomrule
+        \end{tabular}
+        \caption{Definition}
+    \end{table}
+    \end{center}
+    \vfill
+\end{frame}
+\makesection{The Machine Learning Process}
+\begin{enumerate}
+
+
+
+\begin{frame}{The Machine Learning Process}
+    
+        
+    
+        \justifying\LARGE\item \textbf{Data collection and preparation:} This involves collecting data from relevant sources and cleaning and preparing the data for use in machine learning algorithms.
+        \item \textbf{Feature engineering:} This involves creating new features from the raw data that may be more useful for the machine learning algorithm.
+        
+        \end{frame}
+    \begin{frame}
+    
+        
+    
+        \justifying\LARGE\item \textbf{Model selection and training:} This involves selecting a machine learning algorithm and training it on the prepared data.
+        \item \textbf{Model evaluation and tuning:} This involves evaluating the performance of the trained model and tuning the hyperparameters of the model to improve its performance.
+        \item \textbf{Deployment:} This involves deploying the trained model to production so that it can be used to make predictions or decisions on new data.
+        
+        \end{frame}
+\end{enumerate}
+%------------------------------------------------
+% Highlight boxes
+\makesection{Key Algorithms}
+\begin{frame}{Key Algorithms}
+    There are many different machine learning algorithms, but some of the most common ones include:
+
+    \begin{block}{Supervised learning}
+        \begin{itemize}
+        \item Linear regression
+        \item Logistic regression
+        \item Decision trees
+        \item Support vector machines
+        \item Random forests
+        \item Gradient boosting 
+    \end{itemize}
+    \end{block}
+\end{frame}
+\begin{frame}{Key Algorithms}
+    \begin{alertblock}{Unsupervised learning}
+        \begin{itemize}
+        \item K-means clustering
+        \item Hierarchical clustering
+        \item Principal component analysis (PCA)
+        
+    \end{itemize}
+    \end{alertblock}
+
+    \begin{exampleblock}{Reinforcement learning}
+        \begin{itemize}
+        \item Q-learning
+        \item SARSA
+    \end{itemize}
+    \end{exampleblock}
+\end{frame}
+\makesection{Advantages of Machine Learning}
+\begin{frame}{Advantages of Machine Learning}
+
+    
+        \justifying\LARGE 
+        \begin{itemize}\item Fast \item Accurate \item Efficient \item Automation of most applications \item Wide range of real life applications\item Enhanced cyber security and spam detection \item No human Intervention is needed \item Handling multi dimensional data
+    \end{itemize}
+  
+\end{frame}
+\makesection{Disadvantages of Machine Learning}
+\begin{frame}{Disadvantages of Machine Learning}
+
+    
+        \justifying\LARGE 
+        \begin{itemize}
+        \item Requires large and high-quality datasets for effective training.
+        \item High processing power and memory needed, especially for complex models.
+        \item It is very difficult to identify and rectify the errors. 
+        \item Overfitting and Underfitting.
+        \item Interpretation of results Requires more time and space.
+    \end{itemize}
+  
+\end{frame}
+\makesection{Machine Learning Applications}
+\begin{frame}{Machine Learning Applications}
+\Large\begin{itemize}
+\item Commercial
+
+\item Finance
+ 
+
+\item Natural language processing
+\item Computer vision
+\item Robotics
+\item Manufacturing process control
+\item Social media
+\item Scientific
+  \end{itemize}
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+\begin{frame}
+  \begin{figure}[h]
+ 
+    
+    \includegraphics[width=6cm]{figures/Curiosity-Rover-NASA.jpg}
+    \hspace{0.5cm}
+    \includegraphics[width=6cm]{figures/NASA-Spectrum-data-results.png}
+    \vspace{0.6cm}
+
+    \includegraphics[width=6cm]{figures/finance-04-1720716678.jpg}
+    \hspace{0.5cm}
+    \includegraphics[width=6cm]{figures/simatic-rtls-robotics-1-926846266-199075654.jpg}
+    %\includegraphics[width=5cm]{figures/Surface-of-the-moon1.jpg}
+   % \caption{Description of the image}
+   % \label{fig:sample_image}
+\end{figure}
+\end{frame}
+
+
+\makesection{Careers in Machine Learning}
+\begin{frame}
+
+\frametitle{Careers in Machine Learning}
+\begin{enumerate}
+    \LARGE\item \textbf{Data Scientist}\\
+    \justifying 
+    
+    
+    \item \textbf{Machine Learning Engineer}\\
+    \justifying 
+    \LARGE\item \textbf{AI/Machine Learning Specialist}\\
+    \justifying 
+    
+    
+    \item \textbf{Data Engineer}\\
+    \vspace{0.3cm}
+    \justifying Skills: \alert{Python, R, TensorFlow, PyTorch, statistics}, data visualization, machine learning algorithms.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}
+
+\begin{enumerate}
+    \setcounter{enumi}{4}
+   \LARGE\item \textbf{Research Scientist}\\
+    \justifying 
+    \hl{Mathematics}\\
+    \vspace{0.5cm}
+    \Large {\fontfamily{cmr}\selectfont Logistic Regression Cost Function:}\\
+    \vspace{0.1cm}
+    \large $J(\theta) = \frac{1}{m}\sum_{i=1}^{m}[-y^{(i)}\log(h_\theta(x^{(i)})) - (1-y^{(i)})\log(1-h_\theta(x^{(i)}))] + \frac{\lambda}{2m}\sum_{j=1}^{n}\theta_j^2$
+
+    \vspace{0.4cm}
+    \Large{\fontfamily{cmr}\selectfont Neural Network Cost Function:}\\
+    \vspace{0.1cm}
+    \large $J(\Theta) = \frac{1}{m}\sum_{i=1}^{m}\sum_{k=1}^{K}[-y_k^{(i)}\log(h_\Theta(x^{(i)}))_k - (1-y_k^{(i)})\log(1-(h_\Theta(x^{(i)}))_k)] + \frac{\lambda}{2m}\sum_{l=1}^{L-1}\sum_{i=1}^{s_l}
+    \sum_{j=1}^{s_{l+1}}(\Theta^{(l)}_{ji})^2$
+
+
+\end{enumerate}
+\end{frame}
+
+
+\makesection{Stages of knowledge extraction}
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture, overlay]
+        \node[at=(current page.center)] {
+            \includegraphics[width=\paperwidth,height=\paperheight]{figures/image.png}
+        };
+    \end{tikzpicture}
+\end{frame}
+
+%------------------------------------------------
+
+%------------------------------------------------
+
+%------------------------------------------------
+% Section divider frame
+
+
+%------------------------------------------------
+% Theoerm (in highlighted box) and Equation in text
+
+
+%------------------------------------------------
+
+
+%------------------------------------------------
+
+%------------------------------------------------
+% Section divider frame
+\makesection{References}
+
+%------------------------------------------------
+% Citations
+
+
+%------------------------------------------------
+% Refenrenced
+\begin{frame}{References}
+    % Beamer does not support BibTeX so references must be inserted manually as below
+    \footnotesize{
+        \begin{thebibliography}{99}
+            \bibitem[Smith, 2012]{p1} Refresh Science (July 17, 2020)
+            \newblock Introduction to Machine learning
+            \newblock \emph{https://refreshscience.com}
+
+            \bibitem[Doe, 2012]{p1} Stuart Russell (August 25, 2011)
+            \newblock Machine Learning: An Overview. CS194-10 Fall 2011
+            \newblock \emph{University of California, Berkeley\\https://people.eecs.berkeley.edu/~russell/classes/cs194/f11/}
+            \bibitem[Doe, 2013]{p} Jeff Howbert (Winter 2014)
+            \newblock CSS 581, Introduction to Machine Learning
+            \newblock \emph{University of Washington\\http://courses.washington.edu/css581/}
+        \end{thebibliography}
+    }
+\end{frame}
+\makesection{Q\&A}
+%----------------------------------------------------------------------------------------
+% Final PAGE
+% Set the text that is showed on the final slide
+\finalpagetext{Namaste.}
+%----------------------------------------------------------------------------------------
+\makefinalpage
+%----------------------------------------------------------------------------------------
+\end{document}

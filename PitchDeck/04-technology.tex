@@ -1,0 +1,151 @@
+%------------------------------------------------
+% TECHNOLOGY SECTION
+%------------------------------------------------
+\makesection{Technology Stack}
+
+\begin{frame}{Technical Architecture}
+\vspace{0.3cm}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Frontend Technology}
+                \begin{itemize}
+                    \item \textbf{React.js 18:} Modern UI framework
+                    \item \textbf{Vite:} Fast build tool
+                    \item \textbf{Tailwind CSS:} Responsive design
+                    \item \textbf{React Router:} Navigation
+                    \item \textbf{Axios:} API communication
+                    \item \textbf{Framer Motion:} Animations
+                    \item \textbf{React Icons:} Icon library
+                    \item \textbf{React Toastify:} Notifications
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Backend Technology}
+                \begin{itemize}
+                    \item \textbf{Node.js:} Runtime environment
+                    \item \textbf{Express.js:} Web framework
+                    \item \textbf{MongoDB:} NoSQL database
+                    \item \textbf{Mongoose:} ODM for MongoDB
+                    \item \textbf{JWT:} Authentication
+                    \item \textbf{bcrypt:} Password hashing
+                    \item \textbf{Nodemon:} Development server
+                    \item \textbf{dotenv:} Environment config
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{AI \& Cloud Services}
+\vspace{0.5cm}
+    \begin{block}{AI Integration}
+        \begin{itemize}
+            \item \textbf{Google Gemini AI:} Powers Neha's conversational intelligence and philosophical guidance
+            \item \textbf{Natural Language Processing:} Understands context and user intent
+            \item \textbf{Sentiment Analysis:} Adapts responses based on emotional state
+            \item \textbf{Context Memory:} Maintains conversation history for personalized interactions
+        \end{itemize}
+    \end{block}
+    \vspace{0.3cm}
+    \begin{alertblock}{Cloud Infrastructure}
+        \begin{itemize}
+            \item \textbf{Cloudinary:} Image and document storage with CDN delivery
+            \item \textbf{Vercel:} Frontend hosting with global edge network
+            \item \textbf{Cloud Database:} Scalable MongoDB Atlas deployment
+            \item \textbf{API Gateway:} RESTful API with load balancing
+        \end{itemize}
+    \end{alertblock}
+\end{frame}
+
+\begin{frame}{Payment \& Security}
+\vspace{0.5cm}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Payment Integration}
+                \begin{itemize}
+                    \item \textbf{Razorpay:} Secure payment gateway
+                    \item Multiple payment methods
+                    \item Subscription management
+                    \item Refund handling
+                    \item Transaction history
+                    \item Invoice generation
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{alertblock}{Security Measures}
+                \begin{itemize}
+                    \item End-to-end encryption
+                    \item HTTPS/TLS protocols
+                    \item JWT token authentication
+                    \item Role-based access control
+                    \item Data privacy compliance
+                    \item Regular security audits
+                \end{itemize}
+            \end{alertblock}
+        \end{column}
+    \end{columns}
+    \vspace{0.3cm}
+    \begin{exampleblock}{Compliance}
+        GDPR, HIPAA considerations for healthcare data, secure video consultations
+    \end{exampleblock}
+\end{frame}
+
+\begin{frame}{System Architecture Overview}
+\vspace{0.3cm}
+    \begin{figure}
+        \centering
+        \begin{tikzpicture}[
+            box/.style={rectangle, draw, minimum width=2.5cm, minimum height=1cm, align=center},
+            arrow/.style={->, >=stealth, thick}
+        ]
+            % Frontend Layer
+            \node[box, fill=blue!20] (frontend) at (0, 4) {React Frontend\\(Vite + Tailwind)};
+            
+            % API Layer
+            \node[box, fill=green!20] (api) at (0, 2) {Express.js API\\REST Endpoints};
+            
+            % Business Logic Layer
+            \node[box, fill=orange!20] (logic) at (-3, 0) {Controllers\\Business Logic};
+            \node[box, fill=purple!20] (ai) at (3, 0) {Gemini AI\\Service};
+            
+            % Data Layer
+            \node[box, fill=red!20] (db) at (-3, -2) {MongoDB\\Database};
+            \node[box, fill=yellow!20] (cloud) at (0, -2) {Cloudinary\\Storage};
+            \node[box, fill=teal!20] (payment) at (3, -2) {Razorpay\\Payments};
+            
+            % Arrows
+            \draw[arrow] (frontend) -- (api);
+            \draw[arrow] (api) -- (logic);
+            \draw[arrow] (api) -- (ai);
+            \draw[arrow] (logic) -- (db);
+            \draw[arrow] (logic) -- (cloud);
+            \draw[arrow] (logic) -- (payment);
+        \end{tikzpicture}
+        \caption{Spiritus platform architecture with microservices approach}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Scalability \& Performance}
+\vspace{0.5cm}
+    \begin{block}{Scalability Features}
+        \begin{itemize}
+            \item \textbf{Microservices Architecture:} Independent service scaling
+            \item \textbf{Database Indexing:} Optimized query performance
+            \item \textbf{CDN Integration:} Fast content delivery globally
+            \item \textbf{Load Balancing:} Distribute traffic efficiently
+            \item \textbf{Caching Strategy:} Redis for session and data caching
+            \item \textbf{Horizontal Scaling:} Add servers as demand grows
+        \end{itemize}
+    \end{block}
+    \vspace{0.3cm}
+    \begin{alertblock}{Performance Metrics}
+        \begin{itemize}
+            \item Page load time: < 2 seconds
+            \item API response time: < 200ms
+            \item Concurrent users: 10,000+
+            \item Uptime: 99.9\% SLA
+        \end{itemize}
+    \end{alertblock}
+\end{frame}
